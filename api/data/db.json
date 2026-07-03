@@ -1,0 +1,251 @@
+{
+  "blogs": [
+    {
+      "slug": "writing-the-mango-seed-journey",
+      "title": "Writing The Mango Seed: A Journey of Two Years",
+      "date": "June 15, 2026",
+      "author": "Dhruv Jain",
+      "readTime": "5 min read",
+      "excerpt": "How the idea for a novel weaving the wisdom of 100 books was born, and the challenges faced while writing Arjun's journey from a Rajasthan village to global insight.",
+      "content": [
+        "The Mango Seed was born out of a simple question: How do we pass down the lessons that took us a lifetime to learn? I wanted to write something that wasn't just a list of rules, but a story that you could live inside. That is how Arjun's journey was created.",
+        "Writing this book required reading, analyzing, and distilling over 100 classic self-development texts, philosophy journals, and histories. Every single chapter is designed to introduce the reader to 2 to 5 specific frameworks for living—without interrupting the flow of the story.",
+        "We are officially releasing the book on July 13, 2026. Pre-orders are now live, and the reception has been overwhelming. I can't wait for you all to read Arjun's story and find your own lessons under the mango tree."
+      ]
+    },
+    {
+      "slug": "laws-of-life-explained",
+      "title": "The 20 Core Laws of Life: A Sneak Preview",
+      "date": "June 20, 2026",
+      "author": "Dhruv Jain",
+      "readTime": "4 min read",
+      "excerpt": "A deep dive into why the book is structured around twenty laws, and how they provide actionable wisdom for navigating modern challenges.",
+      "content": [
+        "Throughout the forty chapters of The Mango Seed, Arjun learns lessons that coalesce into twenty fundamental guidelines—what we call the Core Laws of Life. These are not rigid rules, but boundaries that keep our attention on what matters.",
+        "For instance, Law 1: 'Silence is not the absence of sound. It is the presence of attention.' In a world full of notifications, attention is our most valuable currency. By cultivating deep listening, we unlock clarity that others miss.",
+        "Another law we explore in Chapter 22 is option value: 'Money is optionality.' Having resources is not about spending; it's about the security and freedom to choose what deserves your time. We explore these concepts in detail through narrative rather than dry lectures."
+      ]
+    }
+  ],
+  "subscribers": [
+    {
+      "email": "monikabinjwaitsolutions@gmail.com",
+      "source": "footer",
+      "createdAt": "2026-07-03T09:57:20.932Z"
+    }
+  ],
+  "contacts": [
+    {
+      "name": "Monika Rathore",
+      "email": "monikabinjwaitsolutions@gmail.com",
+      "message": "testing message",
+      "createdAt": "2026-07-03T11:00:25.135Z"
+    },
+    {
+      "name": "Monika Rathore",
+      "email": "monikabinjwaitsolutions@gmail.com",
+      "message": "dvcdjv kbvjflkbv",
+      "createdAt": "2026-07-03T10:57:36.326Z"
+    },
+    {
+      "name": "Monika Rathore",
+      "email": "monikabinjwaitsolutions@gmail.com",
+      "message": "sdycfsdukjv jkvb,ksdf",
+      "createdAt": "2026-07-03T10:55:37.103Z"
+    },
+    {
+      "name": "Monika Rathore",
+      "email": "monikabinjwaitsolutions@gmail.com",
+      "message": "test message ",
+      "createdAt": "2026-07-03T10:55:20.017Z"
+    },
+    {
+      "name": "Test User",
+      "email": "test@test.com",
+      "message": "Hello from the contact form!",
+      "createdAt": "2026-07-03T10:54:49.421Z"
+    },
+    {
+      "name": "Monika Rathore",
+      "email": "monikabinjwaitsolutions@gmail.com",
+      "message": "testing message",
+      "createdAt": "2026-07-03T10:45:42.601Z"
+    },
+    {
+      "name": "Monika Rathore",
+      "email": "monikabinjwaitsolutions@gmail.com",
+      "message": "dfvdfv bdb",
+      "createdAt": "2026-07-03T10:01:43.862Z"
+    },
+    {
+      "name": "Monika Rathore",
+      "email": "monikabinjwaitsolutions@gmail.com",
+      "message": "nhntr nrtn",
+      "createdAt": "2026-07-03T09:49:06.396Z"
+    }
+  ],
+  "users": [
+    {
+      "email": "monikabinjwaitsolutions@gmail.com",
+      "password": "123456",
+      "name": "monika",
+      "billing": {
+        "address": "vdfbdf",
+        "city": "fvdf",
+        "country": "bfgb",
+        "phone": "878978978",
+        "zip": "fbdb"
+      },
+      "createdAt": "2026-07-03T10:02:51.861Z"
+    },
+    {
+      "email": "monikahachion@gmail.com",
+      "password": "123456",
+      "name": "monika",
+      "billing": {
+        "address": "csdvdf",
+        "city": "vfdfv",
+        "country": "fvdfb",
+        "phone": "878976786",
+        "zip": "dfvdfb"
+      },
+      "devices": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36-en-US"
+      ],
+      "createdAt": "2026-07-03T11:01:53.434Z",
+      "progress": {
+        "chapterIndex": 0,
+        "paragraphIndex": 0,
+        "bookmarks": [],
+        "notes": [],
+        "highlights": [],
+        "history": []
+      }
+    }
+  ],
+  "licenses": [
+    {
+      "email": "monikabinjwaitsolutions@gmail.com",
+      "edition": "ebook",
+      "paymentId": "mock_rzp_payment_1783074996843",
+      "status": "active",
+      "createdAt": "2026-07-03T10:36:37.612Z"
+    },
+    {
+      "email": "monikabinjwaitsolutions@gmail.com",
+      "edition": "ebook",
+      "paymentId": "mock_rzp_payment_1783074996843",
+      "status": "active",
+      "createdAt": "2026-07-03T10:37:00.492Z"
+    },
+    {
+      "email": "monikabinjwaitsolutions@gmail.com",
+      "edition": "ebook",
+      "paymentId": "mock_rzp_payment_1783075080761",
+      "status": "active",
+      "createdAt": "2026-07-03T10:38:01.545Z"
+    },
+    {
+      "email": "monikahachion@gmail.com",
+      "edition": "ebook",
+      "paymentId": "mock_rzp_payment_1783076513673",
+      "status": "active",
+      "createdAt": "2026-07-03T11:01:54.646Z"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch-1",
+      "number": 1,
+      "title": "The Shade of the Old Tree",
+      "content": [
+        "The summer heat in Rajasthan is not merely a temperature; it is a weight. It presses down upon the earth, bleaching the stones and turning the air into a shimmering liquid haze. Under the wide canopy of the ancient mango tree, however, the world was different.",
+        "Arjun lay on his back, eyes closed, listening to the dry wind rattle the leaves above. He was eighteen, full of questions he couldn't name, and restless with a feeling that his life was starting without him. His grandfather sat nearby, carving a piece of dry neem wood.",
+        "“Grandfather,” Arjun asked, without opening his eyes. “Why do you sit under this tree every day? The house is cooler.”",
+        "The old man did not stop his carving. The steady scrape of iron against wood was a comforting rhythm. “The house has walls, Arjun. Walls keep the heat out, but they also keep your mind in. Under this tree, you are part of the landscape. You see the horizon, and you feel the breath of the valley. Here, silence is not the absence of sound. It is the presence of attention.”",
+        "That was Arjun's first lesson. In the weeks that followed, he would learn that attention is the key to understanding the world. To learn, one must first learn to listen—not just to the words of others, but to the silence between them."
+      ]
+    },
+    {
+      "id": "ch-2",
+      "number": 2,
+      "title": "The Seeds of Choice",
+      "content": [
+        "By mid-July, the monsoon had finally broken. The dry, cracked earth of the village absorbed the rain hungrily, releasing a rich, clay-like scent that filled the evening air.",
+        "Arjun's grandfather held a single mango seed in his palm. It was fibrous, dry, and looked completely lifeless. “Everything you will ever build, Arjun, begins like this seed. It looks like nothing. It is small, hard, and silent. But inside it is the memory of every mango tree that came before, and the potential for a whole orchard.”",
+        "“But how does it know how to grow?” Arjun asked, looking at the seed.",
+        "“It does not know,” the grandfather smiled. “It responds to its environment. If you leave it on this stone table, it will rot. If you bury it in the sand without water, it will dry up. But if you plant it in rich soil, water it, and protect the shoot, it has no choice but to become what it is meant to be. Our choices are the soil. We do not control the seed of our destiny, but we control where we plant it.”",
+        "Arjun took the seed from his grandfather's hand. It felt light, but his mind felt heavy with the realization of choice. Every action was a planting. Every day was a crop."
+      ]
+    },
+    {
+      "id": "ch-3",
+      "number": 3,
+      "title": "The Law of Optionality",
+      "content": [
+        "Years later, Arjun found himself in the bustling markets of Jaipur. The quiet village was far behind, and the noise of merchants, cars, and bargaining tourists was overwhelming.",
+        "He was working for a spice merchant, saving every rupee he could. He lived in a tiny room, ate simple meals, and walked everywhere. His coworkers laughed at him. 'Why save so much if you never spend it?' they asked.",
+        "Arjun remembered his grandfather's advice: 'Money is option value. It is optionality.' Having resources is not about buying things you do not need to impress people you do not like. It is about buy-in. It is the security that allows you to say no to a bad deal, and the freedom to say yes when the right tree is ready to plant.",
+        "By keeping his expenses low, Arjun had purchased something far more valuable than clothes or cinema tickets: he had purchased his own time. He was free to study, free to walk away, and free to choose his next path."
+      ]
+    }
+  ],
+  "coupons": [
+    {
+      "code": "LAUNCH50",
+      "discountPercent": 50,
+      "active": true
+    },
+    {
+      "code": "SEED20",
+      "discountPercent": 20,
+      "active": true
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "mock_rzp_payment_1783074996843",
+      "email": "monikabinjwaitsolutions@gmail.com",
+      "name": "monika",
+      "amount": 349,
+      "currency": "INR",
+      "edition": "ebook",
+      "paymentId": "mock_rzp_payment_1783074996843",
+      "status": "completed",
+      "createdAt": "2026-07-03T10:37:00.493Z"
+    },
+    {
+      "orderId": "mock_rzp_payment_1783075080761",
+      "email": "monikabinjwaitsolutions@gmail.com",
+      "name": "monika",
+      "amount": 349,
+      "currency": "INR",
+      "edition": "ebook",
+      "paymentId": "mock_rzp_payment_1783075080761",
+      "status": "completed",
+      "createdAt": "2026-07-03T10:38:01.545Z"
+    },
+    {
+      "orderId": "mock_rzp_payment_1783076513673",
+      "email": "monikahachion@gmail.com",
+      "name": "monika",
+      "amount": 349,
+      "currency": "INR",
+      "edition": "ebook",
+      "paymentId": "mock_rzp_payment_1783076513673",
+      "status": "completed",
+      "createdAt": "2026-07-03T11:01:54.646Z"
+    }
+  ],
+  "books": [
+    {
+      "id": "mango-seed-ebook",
+      "title": "The Mango Seed — E-Book",
+      "price": 349,
+      "coverUrl": "/book-cover-mockup.jpg",
+      "sampleUrl": "/sample.pdf",
+      "published": true
+    }
+  ],
+  "analytics": []
+}
